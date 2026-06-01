@@ -8,7 +8,7 @@ This analysis investigates the geospatial distribution of New York City Departme
 By looking past high-level summary scores, this project extracts keyword-specific metrics alongside allergy-specific regulatory compliance (such as **Violation Code 20-01**: *Missing Food Allergy Posters*). It utilizes statistical normalization and geospatial mapping to identify objective, neighborhood-level public health risk assessments.
 
 ## Data Ethics & Bias Mitigation
-In alignment with modern data ethics frameworks, the localized violation hotspots identified in this study must **NOT** be used to stigmatize specific neighborhoods, cuisines, or food cultures. It is vital to interpret these findings with deliberate, empathetic care:
+In alignment with modern data ethics frameworks, the localized violation hotspots identified in this study must **not** be used to stigmatize specific neighborhoods, cuisines, or food cultures. It is vital to interpret these findings with deliberate, empathetic care:
 
 - **Decentering Neighborhood Bias:** Higher violation rates in specific ZIP codes do not reflect the character of the community or its dining culture. Instead, they serve as structural indicators of **Social Determinants of Health (SDoH)**.
 - **SDoH-Rooted Disparities:** Established by guidelines set by the CDC and *Healthy People 2030*, these hotspots highlight systemic disparities—such as varying socioeconomic factors, language barriers, or uneven access to regulatory and educational resources—which can lead to adverse health outcomes.
