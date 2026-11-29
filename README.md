@@ -1,16 +1,16 @@
 # A Geospatial Analysis of Restaurant Health Violations and Food Allergy Safety in Manhattan
 
-Geospatial analysis of NYC Open Data investigating Manhattan restaurant health violations to isolate food allergy risks, evaluate SDoH-informed safety outcomes, and apply geographic bias-mitigation strategies.
+Geospatial analysis of NYC Open Data investigating Manhattan restaurant health violations to isolate food allergy risks and evaluate SDoH-informed safety outcomes while applying bias-mitigation strategies.
 
 # Project Objective
 This analysis investigates the geospatial distribution of New York City Department of Health and Mental Hygiene (NYCDOHMH) restaurant health violations across Manhattan, isolating specific variables related to food allergy safety and cross-contamination risks.
 
-By looking past high-level summary scores, this project extracts keyword-specific metrics alongside allergy-specific regulatory compliance (such as **Violation Code 20-01**: *Missing Food Allergy Posters*). It utilizes statistical normalization and geospatial mapping to identify objective, neighborhood-level public health risk assessments.
+By looking past the high level summary scores, this project extracts metrics based on keywords alongside allergy-specific regulatory compliance (such as **Violation Code 20-01**: *Missing Food Allergy Posters*). It utilizes statistical normalization and geospatial mapping to identify objective, neighborhood-level public health risk assessments.
 
 ## Data Ethics & Bias Mitigation
-In alignment with modern data ethics frameworks, the localized violation hotspots identified in this study must **not** be used to stigmatize specific neighborhoods, cuisines, or food cultures. It is vital to interpret these findings with deliberate, empathetic care:
+In alignment with data ethics frameworks, the localized violation hotspots identified in this study must **not** be used to stigmatize specific neighborhoods, cuisines, or food cultures. It is vital to interpret these findings with care:
 
-- **Decentering Neighborhood Bias:** Higher violation rates in specific ZIP codes do not reflect the character of the community or its dining culture. Instead, they serve as structural indicators of **Social Determinants of Health (SDoH)**.
+- **Decentering Neighborhood Bias:** Higher violation rates in specific ZIP codes do not reflect the character of the community or its food culture. Instead, they serve as potiential indicators of **Social Determinants of Health (SDoH)**.
 - **SDoH-Rooted Disparities:** Established by guidelines set by the CDC and *Healthy People 2030*, these hotspots highlight systemic disparities—such as varying socioeconomic factors, language barriers, or uneven access to regulatory and educational resources—which can lead to adverse health outcomes.
 - **Advocacy Goal:** The objective of this project is strictly to advocate for public health and food allergy awareness, identifying exactly where city resources, multi-lingual materials, and educational outreach are most needed to protect vulnerable individuals.
 
@@ -33,7 +33,7 @@ This dataset captures active restaurant inspection records in Manhattan spanning
 
 - **Restaurant Volume Density vs. Risk Rates (Decentering Volume from Risks):** Geospatial layering proved that high violation counts do not automatically equate to systemic non-compliance. High density areas (e.g., Lower East Side - 10002) naturally produce larger volumes of total violations due to the overall restaurant count, but display lower normalized risk rates. Comparatively, under-resourced neighborhoods with fewer total restaurants displayed disproportionately higher normalized violation rates per restaurant, showing that other SDoH factors must also be evaluated when looking at the data.
 
-- **Compliance Intersections (Safety & Awareness Overlaps):** Through the overlay of geospatial and compliance metrics, ZIP Codes **10030 (Central Harlem)** and **10040 (Washington Heights)** emerged as the leaders for the highest priority focus areas. These neighborhoods simultaneously suffer from an elevated frequency of critical sanitary failures (**CRITICAL_RATE > 3.4**) and notable informational gaps, with up to **7.6% of establishments completely lacking mandatory food allergy posters**. This intersection indicates that general operational health violations directly correlate with the gaps in allergy-awareness protocols.
+- **Compliance Intersections (Safety & Awareness Overlaps):** Through the overlay of geospatial and compliance metrics, certain ZIP codes emerged for higher frequency of informational gaps in food allergies, with up to **7.6% of establishments completely lacking mandatory food allergy posters**. This indicates that general operational health violations directly correlate with the gaps in allergy-awareness protocols.
 
 ## Top 10 ZIP Codes with Highest Allergy Poster Violation Rates
 1. **10030** - Central Harlem
