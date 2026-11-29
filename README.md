@@ -11,7 +11,7 @@ By looking past the high level summary scores, this project extracts metrics bas
 In alignment with data ethics frameworks, the localized violation hotspots identified in this study must **not** be used to stigmatize specific neighborhoods, cuisines, or food cultures. It is vital to interpret these findings with care:
 
 - **Decentering Neighborhood Bias:** Higher violation rates in specific ZIP codes do not reflect the character of the community or its food culture. Instead, they serve as potiential indicators of **Social Determinants of Health (SDoH)**.
-- **SDoH-Rooted Disparities:** Established by guidelines set by the CDC and *Healthy People 2030*, these hotspots highlight systemic disparities—such as varying socioeconomic factors, language barriers, or uneven access to regulatory and educational resources—which can lead to adverse health outcomes.
+- **SDoH Disparities:** Established by guidelines set by the CDC and *Healthy People 2030*, these hotspots highlight systemic disparities, such as varying socioeconomic factors, language barriers, or uneven access to regulatory and educational resources which can lead to adverse health outcomes.
 - **Advocacy Goal:** The objective of this project is strictly to advocate for public health and food allergy awareness, identifying exactly where city resources, multi-lingual materials, and educational outreach are most needed to protect vulnerable individuals.
 
 # Dataset Description
@@ -31,7 +31,7 @@ This dataset captures active restaurant inspection records in Manhattan spanning
 
 # Key Findings & Insights
 
-- **Restaurant Volume Density vs. Risk Rates (Decentering Volume from Risks):** Geospatial layering proved that high violation counts do not automatically equate to systemic non-compliance. High density areas (e.g., Lower East Side - 10002) naturally produce larger volumes of total violations due to the overall restaurant count, but display lower normalized risk rates. Comparatively, under-resourced neighborhoods with fewer total restaurants displayed disproportionately higher normalized violation rates per restaurant, showing that other SDoH factors must also be evaluated when looking at the data.
+- **Restaurant Volume Density vs. Risk Rates:** Geospatial layering proved that high violation counts do not automatically equate to systemic non-compliance. High density areas (e.g., Lower East Side - 10002) naturally produce larger volumes of total violations due to the overall restaurant count, but display lower normalized risk rates. Comparatively, under-resourced neighborhoods with fewer total restaurants displayed disproportionately higher normalized violation rates per restaurant, showing that other SDoH factors must also be evaluated when looking at the data.
 
 - **Compliance Intersections (Safety & Awareness Overlaps):** Through the overlay of geospatial and compliance metrics, certain ZIP codes emerged for higher frequency of informational gaps in food allergies, with up to **7.6% of establishments completely lacking mandatory food allergy posters**. This indicates that general operational health violations directly correlate with the gaps in allergy-awareness protocols.
 
